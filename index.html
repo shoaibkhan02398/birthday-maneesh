@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Maneesh</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600&family=Poppins&display=swap" rel="stylesheet">
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Poppins', sans-serif;
+  background: radial-gradient(circle at top, #1a1a1a, #000);
+  color: #fff;
+  overflow-x: hidden;
+  text-align: center;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 3rem;
+  color: gold;
+  margin-top: 60px;
+  animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+  from { text-shadow: 0 0 10px gold; }
+  to { text-shadow: 0 0 25px #ffd700; }
+}
+
+.message {
+  max-width: 800px;
+  margin: 30px auto;
+  font-size: 1.2rem;
+  line-height: 1.8;
+  padding: 20px;
+}
+
+.cake {
+  font-size: 80px;
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-20px); }
+}
+
+.heart {
+  position: fixed;
+  top: -10px;
+  color: pink;
+  font-size: 20px;
+  animation: fall linear infinite;
+}
+
+@keyframes fall {
+  to { transform: translateY(110vh); }
+}
+
+footer {
+  margin: 40px 0;
+  font-size: 0.9rem;
+  color: #aaa;
+}
+</style>
+</head>
+
+<body>
+
+<h1>Happy Birthday Maneesh 🎉</h1>
+
+<div class="cake">🎂</div>
+
+<div class="message">
+<p>
+Dear Maneesh,<br><br>
+Today is not just a date, it’s a celebration of **you** ✨  
+Your smile, your kindness, and your presence make life brighter.
+Even though distance separates us by thousands of kilometers,
+this little website carries my wishes straight to your heart 💛
+<br><br>
+May your life be filled with success, peace, happiness,
+and moments that feel as special as today.
+<br><br>
+Enjoy your day like a king 👑  
+You deserve nothing but the best.
+</p>
+</div>
+
+<footer>
+Made with ❤️ by Sakib
+</footer>
+
+<audio autoplay loop>
+  <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_7c1b2b0b02.mp3" type="audio/mpeg">
+</audio>
+
+<script>
+for (let i = 0; i < 30; i++) {
+  let heart = document.createElement("div");
+  heart.className = "heart";
+  heart.innerHTML = "❤";
+  heart.style.left = Math.random() * 100 + "vw";
+  heart.style.animationDuration = (3 + Math.random() * 5) + "s";
+  document.body.appendChild(heart);
+}
+</script>
+
+</body>
+</html>
